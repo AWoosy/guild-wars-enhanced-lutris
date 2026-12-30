@@ -5,8 +5,10 @@ This project provides a Lutris installer script for the game "Guild Wars". It is
 ## Features
 
 - [gMod](https://github.com/gwdevhub/gMod) - allows to load player modifications
-    - [Borderless_Cartography_Made_Easy_2015_1.3.tpf](https://wiki.guildwars.com/wiki/Player-made_Modifications/Cartography_Index) is loaded by default
-    - [Minimalus_UI_v2.1.tpf](https://wiki.guildwars.com/wiki/User:Jujin/Minimalus_UI_Mod) is installed but not loaded by default (learn more below)
+    - [Borderless_Cartography_Made_Easy_2015_1.3.tpf](https://wiki.guildwars.com/wiki/Player-made_Modifications/Cartography_Index) is disabled by default
+    - [Minimalus_UI_v2.1.tpf](https://wiki.guildwars.com/wiki/User:Jujin/Minimalus_UI_Mod) is installed and loaded by default (learn more below)
+    - [50%-90% Marks.tpf](https://wiki.guildwars.com/wiki/Player-made_Modifications/GUI_Index#50%-90%_Marks) is installed and loaded by default
+    - [Realm_of_Torment_New_Map.tpf] is installed and disabled by default
 - [GWToolbox](https://www.gwtoolbox.com/) - a collection of several tools and enhancements for the original Guild Wars
 - [ChatFilter](https://guildwarslegacy.com/forum/thread/2956-chat-filter-filter-out-gold-spammers/) - filter out gold spammers
 - [Multiple launchers available](#launchers) - choose your preferred launcher when starting the game
@@ -20,7 +22,7 @@ This project provides a Lutris installer script for the game "Guild Wars". It is
 ### Manual Installation
 
 1. Install [Lutris](https://lutris.net/)
-2. Download [Guild Wars Enhanced installer](https://mangelmaxime.github.io/guild-wars-enhanced-lutris/scripts/guild-wars-enhanced.yml)
+2. Download [Guild Wars Enhanced installer](https://github.com/AWoosy/guild-wars-enhanced-lutris/raw/refs/heads/main/scripts/guild-wars-enhanced.yml)
 3. Install the game using Lutris:
    - Open Lutris
    - Click on the "+" button to add a new game
@@ -39,7 +41,7 @@ This project provides a Lutris installer script for the game "Guild Wars". It is
 First ensure that [Lutris](https://lutris.net/) and `curl` are installed on your system. Then execute:
 
 ```bash
-curl -fsSL https://mangelmaxime.github.io/guild-wars-enhanced-lutris/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AWoosy/guild-wars-enhanced-lutris/refs/heads/main/scripts/install.sh | bash
 ```
 
 ## Launchers
@@ -57,9 +59,9 @@ This installer provides several launchers to choose from, allowing you to custom
 
 ## Configure `gMod`
 
-By default, only `Borderless_Cartography_Made_Easy_2015_1.3.tpf` is loaded.
+By default,  `Borderless_Cartography_Made_Easy_2015_1.3.tpf` is disabled.
 
-If you want to load the `Minimalus_UI_v2.1.tpf`, you can do so by following these steps:
+If you want to remove the `Minimalus_UI_v2.1.tpf`, you can do so by following these steps:
 
 1. Go to your installation directory, usually:
 
@@ -70,7 +72,7 @@ If you want to load the `Minimalus_UI_v2.1.tpf`, you can do so by following thes
 
 2. Navigate to `drive_c/gMod`
 3. Open `modlist.txt` in a text editor
-4. Remove `#` from `#C:\gMod\Minimalus_UI_v2.1.tpf` line
+4. Add `#` to `#C:\gMod\Minimalus_UI_v2.1.tpf` line
 5. Save the file
 6. You can now launch the game with one of the launchers that enables gMod
 
