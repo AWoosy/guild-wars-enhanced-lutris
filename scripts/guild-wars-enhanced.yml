@@ -111,7 +111,7 @@ script:
         description: Copying Minimalus UI
         src: minimalus-ui
         dst: $GAMEDIR/drive_c/gMod/
-     - move:
+    - move:
         description: Copying 50-90-Marks
         src: 50-90-Marks
         dst: $GAMEDIR/drive_c/gMod/
