@@ -50,9 +50,9 @@ This installer provides several launchers to choose from, allowing you to custom
 
 | Launcher                                   | Default | Description                                                                                      |
 | ------------------------------------------ | :-----: | ------------------------------------------------------------------------------------------------ |
-| Guild Wars (Full Enhanced)                 |   ✅    | Full experience with gMod, Cartography Made Easy and GWToolblox enabled                          |
+| Guild Wars (Full Enhanced)                 |   ✅    | Full experience with gMod, Minimalus-UI/50%-90%-Marks and GWToolblox enabled                     |
 | Guild Wars (Pure)                          |         | Just the standard game                                                                           |
-| Guild Wars (gMod only)                     |         | Only gMod enabled with Cartography Made Easy loaded                                              |
+| Guild Wars (gMod only)                     |         | Only gMod enabled with Minimalus-UI and 50%-90%-Marks loaded                                     |
 | Guild Wars (GWToolbox only)                |         | Only GWToolbox enabled                                                                           |
 | Update GWToolbox                           |         | Update GWToolbox to the latest version                                                           |
 | Guild Wars - Download all updates (-image) |         | Download all updates for the game so you don't have to download them later when you run the game |
