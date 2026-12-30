@@ -7,7 +7,7 @@ runner: wine
 script:
   wine:
     # Default wine version is not working for me (stuck at Loading 0 files remaining)
-    version: wine-10.16-staging-amd64-wow64
+    # version: wine-10.16-staging-amd64-wow64
   game:
     exe: $GAMEDIR/drive_c/Injectory/injectory.x86.exe
     args: -l "C:/Program Files (x86)/Guild Wars/Gw.exe" -i "C:/gMod/gMod.dll" -i "C:\Users\$USER\Documents\GWToolboxpp\GWToolboxdll.dll"
@@ -34,16 +34,18 @@ script:
         prefix: $GAMEDIR
   files:
     - client: http://cloudfront.guildwars2.com/client/GwSetup.exe
-    - gwtoolbox: https://github.com/gwdevhub/GWToolboxpp/releases/download/7.8_Exe/GWToolbox.exe
+    - gwtoolbox: https://github.com/gwdevhub/GWToolboxpp/releases/download/8.35_Release/GWToolbox.exe
     - injectory: https://github.com/blole/injectory/releases/download/6.1.0/injectory.x86.exe
     - gmod: https://github.com/gwdevhub/gMod/releases/download/v1.7.0.3/gMod.dll
     # Original file from https://www.guildwarslegacy.com/ChatFilter.ini takes 5-10sec to download
     # so we use a mirror instead
     - chatfilter: https://raw.githubusercontent.com/kevinpetit/legacy-chatfilter/master/ChatFilter.ini
-    - cartography-made-easy: "https://raw.githubusercontent.com/MangelMaxime/guild-wars-enhanced-lutris/main/extras/Borderless_Cartography_Made_Easy_2015_1.3.tpf"
-    - minimalus-ui: "https://raw.githubusercontent.com/MangelMaxime/guild-wars-enhanced-lutris/main/extras/Minimalus_UI_v2.1.tpf"
-    - coverart: "https://raw.githubusercontent.com/MangelMaxime/guild-wars-enhanced-lutris/main/extras/coverart.jpg"
-    - banner: "https://raw.githubusercontent.com/MangelMaxime/guild-wars-enhanced-lutris/main/extras/banner.jpg"
+    - cartography-made-easy: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/c145d8e2a9958d781a9d5ac3703d7fb55b543c7f/extras/Borderless_Cartography_Made_Easy_2015_1.3.tpf"
+    - minimalus-ui: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/c145d8e2a9958d781a9d5ac3703d7fb55b543c7f/extras/Minimalus_UI_v2.1.tpf"
+    - 50-90-Marks: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/c145d8e2a9958d781a9d5ac3703d7fb55b543c7f/extras/50-90-Marks.tpf"
+    - Realm_of_Torment_New_Map: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/c145d8e2a9958d781a9d5ac3703d7fb55b543c7f/extras/Realm_of_Torment_New_Map.tpf"
+    - coverart: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/main/extras/coverart.jpg"
+    - banner: "https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/main/extras/banner.jpg"
   installer:
     ################
     #  Guild Wars  #
@@ -109,16 +111,25 @@ script:
         description: Copying Minimalus UI
         src: minimalus-ui
         dst: $GAMEDIR/drive_c/gMod/
+     - move:
+        description: Copying 50-90-Marks
+        src: 50-90-Marks
+        dst: $GAMEDIR/drive_c/gMod/
+    - move:
+        description: Copying Realm of Torment Map
+        src: Realm_of_Torment_New_Map
+        dst: $GAMEDIR/drive_c/gMod/
     - write_file:
         description: Creating modlist.txt for gMod
         file: $GAMEDIR/drive_c/gMod/modlist.txt
         content: |
           # Remove the # to enable a mod
 
-          C:\gMod\Borderless_Cartography_Made_Easy_2015_1.3.tpf
-          #C:\gMod\Minimalus_UI_v2.1.tpf
-        # We don't enable Minimalus UI by default because it can be intrusive
-        # and some users may prefer to use the original UI
+          #C:\gMod\Borderless_Cartography_Made_Easy_2015_1.3.tpf
+          C:\gMod\50-90-Marks.tpf
+          C:\gMod\Minimalus_UI_v2.1.tpf
+          C:\gMod\Realm_of_Torment_New_Map.tpf
+        
 
     ###############
     #  Chatfilter #
