@@ -8,7 +8,7 @@ This project provides a Lutris installer script for the game "Guild Wars". It is
     - [Borderless_Cartography_Made_Easy_2015_1.3.tpf](https://wiki.guildwars.com/wiki/Player-made_Modifications/Cartography_Index) is disabled by default
     - [Minimalus_UI_v2.1.tpf](https://wiki.guildwars.com/wiki/User:Jujin/Minimalus_UI_Mod) is installed and loaded by default (learn more below)
     - [50%-90% Marks.tpf](https://wiki.guildwars.com/wiki/Player-made_Modifications/GUI_Index#50%-90%_Marks) is installed and loaded by default
-    - [Realm_of_Torment_New_Map.tpf] is installed and disabled by default
+    - Realm_of_Torment_New_Map.tpf is installed and disabled by default
 - [GWToolbox](https://www.gwtoolbox.com/) - a collection of several tools and enhancements for the original Guild Wars
 - [ChatFilter](https://guildwarslegacy.com/forum/thread/2956-chat-filter-filter-out-gold-spammers/) - filter out gold spammers
 - [Multiple launchers available](#launchers) - choose your preferred launcher when starting the game
