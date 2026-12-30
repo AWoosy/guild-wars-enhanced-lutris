@@ -8,7 +8,7 @@ if ! command -v lutris &> /dev/null; then
     exit 1
 fi
 
-URL="https://mangelmaxime.github.io/guild-wars-enhanced-lutris/scripts/guild-wars-enhanced.yml"
+URL="https://github.com/AWoosy/guild-wars-enhanced-lutris/blob/main/scripts/guild-wars-enhanced.yml"
 
 DOWNLOAD_DIR=$(mktemp -d)
 
