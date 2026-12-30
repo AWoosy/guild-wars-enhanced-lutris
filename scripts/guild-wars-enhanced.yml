@@ -128,7 +128,7 @@ script:
           #C:\gMod\Borderless_Cartography_Made_Easy_2015_1.3.tpf
           C:\gMod\50-90-Marks.tpf
           C:\gMod\Minimalus_UI_v2.1.tpf
-          C:\gMod\Realm_of_Torment_New_Map.tpf
+          #C:\gMod\Realm_of_Torment_New_Map.tpf
         
 
     ###############
