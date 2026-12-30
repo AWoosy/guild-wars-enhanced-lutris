@@ -34,7 +34,7 @@ script:
         prefix: $GAMEDIR
   files:
     - client: http://cloudfront.guildwars2.com/client/GwSetup.exe
-    - gwtoolbox: https://github.com/gwdevhub/GWToolboxpp/releases/download/7.8_Exe/GWToolbox.exe
+    - gwtoolbox: https://github.com/gwdevhub/GWToolboxpp/releases/download/8.35_Release/GWToolbox.exe
     - injectory: https://github.com/blole/injectory/releases/download/6.1.0/injectory.x86.exe
     - gmod: https://github.com/gwdevhub/gMod/releases/download/v1.7.0.3/gMod.dll
     # Original file from https://www.guildwarslegacy.com/ChatFilter.ini takes 5-10sec to download
